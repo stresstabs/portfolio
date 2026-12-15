@@ -22,7 +22,7 @@
 
     {
       title: "Project name",
-      video: "assets/my-edit.mp4",  // an .mp4 in this folder, or a YouTube / Google Drive link
+      video: "my-edit.mp4",  // an .mp4 next to index.html (just the file name), or a YouTube / Google Drive link
       image: "",                    // a screenshot instead of a video (good for workflows)
       poster: "",                   // optional cover picture for the card
       label: "Spec ad",             // short tag shown above the title
@@ -98,7 +98,7 @@ const PROJECTS = {
   ],
   // The featured bridge piece, shown big at the top of AI Automation (edit + automation in one video).
   feature: [
-    { title: "AI Ad Factory, Explained", video: "assets/automation/ai-factory-explainer.mp4", poster: "assets/automation/ai-factory-explainer.webp", aspect: "16:9", duration: "00:38",
+    { title: "AI Ad Factory, Explained", video: "ai-factory-explainer.mp4", poster: "assets/automation/ai-factory-explainer.webp", aspect: "16:9", duration: "00:38",
       label: "Featured · Automation explainer",
       description: "A motion-graphics explainer of my own n8n automation: a product link goes in, the AI writes the ad pack, the clips are generated, then edited and posted. I built the workflow and edited the video, so it shows both sides of what I do: I can automate the work and I can make the edit.",
       tools: ["n8n", "Claude (Anthropic)", "Google Sheets", "Google Flow", "Motion graphics"] }
@@ -106,33 +106,33 @@ const PROJECTS = {
   video: [
     // order (user's choice): client-style ads first (3 different niches in the first row), then the original series, Ep. 1 → Ep. 2, as the closer.
     // Web copies (720p) of the user's own videos; covers are built into the page.
-    { title: "HODEKT 5-in-1 Air Wrap", video: "assets/video/hodekt-airwrap.mp4", poster: "assets/video/hodekt-airwrap.webp", cat: "Product videos", duration: "00:30", featured: true, label: "Product ad",
+    { title: "HODEKT 5-in-1 Air Wrap", video: "hodekt-airwrap.mp4", poster: "assets/video/hodekt-airwrap.webp", cat: "Product videos", duration: "00:30", featured: true, label: "Product ad",
       description: "A beauty-tool ad: glamour product shots, curls and smoothing, ending on a clean end card." },
-    { title: "Lucky Beauty Gentle Facial Cleanser", video: "assets/video/lucky-beauty-cleanser.mp4", poster: "assets/video/lucky-beauty-cleanser.webp", cat: "AI ads", duration: "00:15", label: "Skincare ad · Taglish",
+    { title: "Lucky Beauty Gentle Facial Cleanser", video: "lucky-beauty-cleanser.mp4", poster: "assets/video/lucky-beauty-cleanser.webp", cat: "AI ads", duration: "00:15", label: "Skincare ad · Taglish",
       description: "A skincare ad that goes from the \"hiding era\" to the \"confident era\", ending on the product and a Shop now button." },
-    { title: "Attack Shark X11 Mouse Ad", video: "assets/video/x11-mouse-ad.mp4", poster: "assets/video/x11-mouse-ad.webp", cat: "AI ads", duration: "00:25", label: "TikTok Shop ad · Taglish",
+    { title: "Attack Shark X11 Mouse Ad", video: "x11-mouse-ad.mp4", poster: "assets/video/x11-mouse-ad.webp", cat: "AI ads", duration: "00:25", label: "TikTok Shop ad · Taglish",
       description: "A gaming-mouse ad cut from Valorant gameplay, with a Taglish voiceover and an aim-meter gag that fills up as the plays get cleaner." },
-    { title: "24 sqm Studio Tour", video: "assets/video/studio-tour.mp4", poster: "assets/video/studio-tour.webp", cat: "AI ads", duration: "00:44", label: "Real estate · TikTok",
+    { title: "24 sqm Studio Tour", video: "studio-tour.mp4", poster: "assets/video/studio-tour.webp", cat: "AI ads", duration: "00:44", label: "Real estate · TikTok",
       description: "An agent walks a 24 sqm studio room by room, from the floor plan to the kitchen and bathroom, ending with \"comment MINE\"." },
-    { title: "MATTE INK Terracotta Brown", video: "assets/video/matte-ink.mp4", poster: "assets/video/matte-ink.webp", cat: "AI ads", duration: "00:33", label: "Lipstick UGC ad · Taglish",
+    { title: "MATTE INK Terracotta Brown", video: "matte-ink.mp4", poster: "assets/video/matte-ink.webp", cat: "AI ads", duration: "00:33", label: "Lipstick UGC ad · Taglish",
       description: "A UGC-style lipstick ad: a rub test and a glass test (\"not a trace\"), a close-up application, and a TikTok Shop price card to close." },
-    { title: "The Problem Shop", video: "assets/video/problem-shop.mp4", poster: "assets/video/problem-shop.webp", cat: "AI short film", duration: "00:25", label: "AI short film · Cinematic",
+    { title: "The Problem Shop", video: "problem-shop.mp4", poster: "assets/video/problem-shop.webp", cat: "AI short film", duration: "00:25", label: "AI short film · Cinematic",
       description: "A cinematic AI short set on a rainy night: a boy walks into a little shop called The Problem Shop with a jar of glowing speech bubbles, and meets the shopkeeper and her brass robot." },
-    { title: "Rent-a-Jowa sa Pasko", video: "assets/video/rent-a-jowa.mp4", poster: "assets/video/rent-a-jowa.webp", cat: "3D storytime", duration: "01:27", label: "Original series · Ep. 1",
+    { title: "Rent-a-Jowa sa Pasko", video: "rent-a-jowa.mp4", poster: "assets/video/rent-a-jowa.webp", cat: "3D storytime", duration: "01:27", label: "Original series · Ep. 1",
       description: "A Pasko storytime about bringing a rented jowa to the family reunion, told with blocky 3D characters and punchline captions." },
-    { title: "Ninang on Hide Mode", video: "assets/video/ninang-hide-mode.mp4", poster: "assets/video/ninang-hide-mode.webp", cat: "3D storytime", duration: "01:32", label: "Original series · Ep. 2",
+    { title: "Ninang on Hide Mode", video: "ninang-hide-mode.mp4", poster: "assets/video/ninang-hide-mode.webp", cat: "3D storytime", duration: "01:32", label: "Original series · Ep. 2",
       description: "Episode 2 with the same blocky cast: a ninang hides from her inaanak on Christmas Day, level by level, with a hide-mode checklist, a ₱0.00 e-wallet and SUSMARYOSEPPP pops." }
   ],
   editing: [
     // order (user's choice): strongest client-type edits first, the fun Taglish gaming edit last.
     // Web copies of the user's own edits; covers are built into the page.
-    { title: "Kylie Podcast, 4 Edit Styles", video: "assets/editing/kylie-podcast-styles.mp4", poster: "assets/editing/kylie-podcast-styles.webp", label: "Podcast edit · Style comparison", duration: "00:36",
+    { title: "Kylie Podcast, 4 Edit Styles", video: "kylie-podcast-styles.mp4", poster: "assets/editing/kylie-podcast-styles.webp", label: "Podcast edit · Style comparison", duration: "00:36",
       description: "One podcast clip cut four ways: the raw footage, a TikTok edit, an elegant serif look and a kinetic version with captions and pop-up cards." },
-    { title: "4 Rules for Perfect Sleep", video: "assets/editing/perfect-sleep.mp4", poster: "assets/editing/perfect-sleep.webp", label: "Talking head · Raw vs edited", duration: "00:31",
+    { title: "4 Rules for Perfect Sleep", video: "perfect-sleep.mp4", poster: "assets/editing/perfect-sleep.webp", label: "Talking head · Raw vs edited", duration: "00:31",
       description: "A talking-head clip turned into a short with title cards, B-roll, a clock and timeline graphics, and big keyword captions, shown next to the raw footage." },
-    { title: "Romanticize Your Life", video: "assets/editing/pink-cozy.mp4", poster: "assets/editing/pink-cozy.webp", label: "Aesthetic edit · Beat sync", duration: "00:17",
+    { title: "Romanticize Your Life", video: "pink-cozy.mp4", poster: "assets/editing/pink-cozy.webp", label: "Aesthetic edit · Beat sync", duration: "00:17",
       description: "A beat-synced, soft-pink lifestyle edit: desk setup, coffee, outfit and city-sunset shots with a warm film look." },
-    { title: "4K Clutch, Classic Lang", video: "assets/editing/ano-juna-meme.mp4", poster: "assets/editing/ano-juna-meme.webp", label: "Gaming meme edit · Taglish", duration: "00:22",
+    { title: "4K Clutch, Classic Lang", video: "ano-juna-meme.mp4", poster: "assets/editing/ano-juna-meme.webp", label: "Gaming meme edit · Taglish", duration: "00:22",
       description: "A Valorant eco-round clutch with only a Classic, cut as a meme edit: Taglish captions, a kill counter and a black-and-white CLUTCH finish." }
   ]
 };
@@ -148,14 +148,14 @@ const SITE = {
     "I'm a Computer Science graduate from Cavite, Philippines. I specialize in AI automation, AI video generation, and video editing. I use AI-powered tools to build smarter workflows, transform creative ideas into visual content, and make processes more efficient.",
     "I'm passionate about combining technology and creativity — from automating repetitive tasks to generating cinematic videos and editing engaging content."
   ],
-  aboutVideo: "",     // the video in the About me player, e.g. "assets/you-talk-i-build.mp4"
+  aboutVideo: "",     // the video in the About me player, e.g. "you-talk-i-build.mp4"
   aboutLine: "You talk. I build.",
   portfolio: "",      // e.g. a link to your other portfolio or reel
   email: "marycorinnep@gmail.com",
   linkedin: "https://www.linkedin.com/in/mary-corinne-pari%C3%B1as-34a668257/",
   photo: "assets/about/photo-cutout.webp",   // shown in the About me player card (cut out of src-art/photo.webp)
   // the "You talk, I build" video in the About me card (also on Drive: https://drive.google.com/file/d/11DKJhY61MQxmFrgbRZZAtMMKwK9mm77e/view)
-  introVideo: "assets/showreel.mp4",
+  introVideo: "showreel.mp4",
   introPoster: "assets/showreel-poster.webp",
   showEmptySlots: true
 };
